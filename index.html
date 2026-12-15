@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PFR Flowchart &amp; Thinking Workflow Atlas · SY 2026–2027</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">⚖</div>
+      <div>
+        <div class="brand-title">PFR Flowchart &amp; Workflow Atlas</div>
+        <div class="brand-sub">Dean Mawis SY 2026–2027 · 16 Modules · 12 Thinking Workflows</div>
+      </div>
+    </div>
+
+    <div class="mode-tabs" role="tablist">
+      <button class="mode-tab active" data-mode="flowchart">📊 Multi-Module Flowchart</button>
+      <button class="mode-tab" data-mode="workflow">🧠 Thinking Workflows (12)</button>
+    </div>
+
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input id="globalSearch" class="search-input" type="text" placeholder="Search provisions, cases, or workflows ( / )..." autocomplete="off" />
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </header>
+
+  <!-- MAIN 3-COLUMN WORKSPACE -->
+  <main id="workspace" class="workspace">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div id="sidebarHead" class="sidebar-head"></div>
+      <div id="sidebarBody" class="sidebar-body"></div>
+    </aside>
+
+    <!-- CENTER INTERACTIVE CANVAS -->
+    <section id="canvasStage" class="canvas-stage">
+      <div id="canvasToolbar" class="canvas-toolbar"></div>
+
+      <div id="canvasViewport" class="canvas-viewport">
+        <svg id="edgesSvg" class="edges-layer" width="1" height="1"></svg>
+        <div id="nodesLayer" class="nodes-layer"></div>
+      </div>
+
+      <!-- LEGEND (FLOWCHART MODE) -->
+      <div id="legendBar" class="legend-bar">
+        <span class="leg-item"><span class="leg-line" style="background:#60a5fa"></span>Rule</span>
+        <span class="leg-item"><span class="leg-line" style="background:#34d399"></span>Valid / Yes</span>
+        <span class="leg-item"><span class="leg-line dashed"></span>Exception / Void</span>
+        <span class="leg-item"><span class="leg-line" style="background:#22d3ee"></span>Cross-Module Bridge</span>
+        <span class="leg-item"><span class="leg-line" style="background:#fbbf24"></span>Upstream (Hover)</span>
+      </div>
+
+      <!-- DOCKED PROMPT CARD (WORKFLOW MODE) -->
+      <div id="wfPromptDock" class="wf-prompt-dock"></div>
+    </section>
+
+    <!-- RIGHT INSPECTOR / ALAC DOSSIER -->
+    <aside class="inspector">
+      <div id="inspectorHead" class="inspector-head"></div>
+      <div id="inspectorBody" class="inspector-body"></div>
+    </aside>
+  </main>
+
+  <!-- BOTTOM CHRONOLOGICAL JURISPRUDENCE TIMELINE -->
+  <footer id="timelineDock" class="timeline-dock">
+    <div class="timeline-head">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <span class="sidebar-title">⏳ Jurisprudence Evolution Timeline</span>
+        <span id="tlCount" style="font-size:11px;color:var(--text-muted)"></span>
+      </div>
+      <div style="display:flex;gap:6px;">
+        <button id="btnTlPlay" class="mini-btn">▶ Play Evolution</button>
+        <button id="btnTlCollapse" class="mini-btn">▼ Collapse</button>
+      </div>
+    </div>
+    <div id="timelineTrack" class="timeline-track"></div>
+  </footer>
+
+  <!-- MODULAR ZERO-DEPENDENCY SCRIPTS -->
+  <script src="js/modules-data.js"></script>
+  <script src="js/bridges-data.js"></script>
+  <script src="js/workflows-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
