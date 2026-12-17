@@ -1271,6 +1271,26 @@
     state.scale = next;
     applyTransform();
   }, { passive: false });
+  window.addEventListener("keydown", ev => {
+    const el = document.activeElement;
+    if (el && (el.tagName === "TEXTAREA" || (el.tagName === "INPUT" && !["checkbox", "radio"].includes(el.type)))) return;
+    if (ev.key === "/") { ev.preventDefault(); elSearch.focus(); return; }
+    const isBack = ev.key === "Backspace" || ev.code === "Backspace";
+    if (state.mode === "workflow") {
+      if (["1", "2", "3", "4"].includes(ev.key)) { wfChooseOption(Number(ev.key) - 1); }
+      else if (isBack) { ev.preventDefault(); wfUndo(); panToWorkflowCurrent(); }
+    } else if (state.mode === "flowchart" && state.selectedNodeId) {
+      const n = NODE_MAP[state.selectedNodeId];
+      if (n && ["1", "2", "3", "4"].includes(ev.key)) {
+        const out = n.module.edges.filter(e => e.from === n.id);
+        const targetEdge = out[Number(ev.key) - 1];
+        if (targetEdge) focusNode(targetEdge.to, true);
+      } else if (n && isBack) {
+        const inc = n.module.edges.filter(e => e.to === n.id);
+        if (inc.length) { ev.preventDefault(); focusNode(inc[0].from, false); }
+      }
+    }
+  }, true);
 
   // ---------------- GLOBAL SEARCH ----------------
   function runSearch(q) {
