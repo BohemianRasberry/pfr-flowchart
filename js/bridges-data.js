@@ -1,178 +1,178 @@
-// Cross-Module Interaction Bridges (Dynamic Multi-Module Overlays)
+// Cross-Module Interaction Bridges (v3 Question-Tree Linked)
 window.PFR_BRIDGES = [
   {
     "id": "B01",
-    "from": "M01_N2",
-    "to": "M10_N3",
-    "label": "FC 256 Retroactivity Cutoff (Escalona 2022)",
-    "detail": "NCC Art. 4 & FC 256 determine whether unilateral CPG disposition is voidable (pre-Aug 3, 1988 under NCC) or void (on/after Aug 3, 1988 under FC 124)."
+    "from": "M01_A3",
+    "to": "M10_Q2",
+    "label": "FC 256 Cutoff → Escalona Sale Date",
+    "detail": "Vested-right protection under NCC 4 & FC 256 governs whether a unilateral CPG sale is voidable (<Aug 3, 1988) or void (≥Aug 3, 1988) in M10."
   },
   {
     "id": "B02",
-    "from": "M01_N6",
-    "to": "M07_N3",
+    "from": "M01_A5",
+    "to": "M07_A4",
     "label": "Custom Contrary to Law (Anaban 2021)",
-    "detail": "NCC 11–12 bars recognition of indigenous customary divorce since no statute authorizes dissolving a civil marriage by custom."
+    "detail": "NCC 11–12 voids indigenous customary divorce (Ibaloi) since no statute authorizes dissolving a civil marriage by custom."
   },
   {
     "id": "B03",
-    "from": "M02_N2",
-    "to": "M07_N1",
-    "label": "Nationality Rule vs. FC 26(2)",
-    "detail": "NCC Art. 15 binds Filipinos abroad (Tenchavez), carved out ONLY by FC 26(2) mixed-marriage divorce (Orbecido; Manalo)."
+    "from": "M02_A2",
+    "to": "M07_Q1",
+    "label": "Nationality Principle → Divorce Question",
+    "detail": "NCC Art. 15 binds Filipinos abroad (Tenchavez), feeding directly into M07's root question: 'Is there absolute divorce in the Philippines?'"
   },
   {
     "id": "B04",
-    "from": "M02_N5",
-    "to": "M05_N3",
-    "label": "Pulido En Banc: No Prejudicial Q in Bigamy",
-    "detail": "Pulido v. People (2021) reversed prior rule: void ab initio marriage can be raised directly as a defense in criminal bigamy without prior Art. 40 decree."
+    "from": "M02_A6",
+    "to": "M05_A3",
+    "label": "Pulido En Banc: Direct Defense in Bigamy",
+    "detail": "Under Pulido v. People (2021 En Banc), a void ab initio marriage can be raised directly in criminal bigamy without a prior Art. 40 civil decree."
   },
   {
     "id": "B05",
-    "from": "M03_N4",
-    "to": "M04_N1",
+    "from": "M03_A3",
+    "to": "M04_A1",
     "label": "RA 11596 Child Marriage (<18 Void)",
-    "detail": "Minority (<18) is an absolute absence of legal capacity rendering marriage void ab initio (FC 35(1)) and criminalized under RA 11596."
+    "detail": "Minority (<18) is an absolute absence of legal capacity rendering the marriage void ab initio (FC 35(1)) and criminalized under RA 11596."
   },
   {
     "id": "B06",
-    "from": "M04_N1",
-    "to": "M05_N1",
-    "label": "Absence of Requisite → Void (FC 35)",
-    "detail": "Total absence of an essential or formal requisite (except good-faith officer or exempt license) routes directly to Void Marriages under FC 4(1) & 35."
+    "from": "M04_A1",
+    "to": "M05_Q1",
+    "label": "Essential Absent → Void Marriage Audit",
+    "detail": "Total absence of an essential requisite routes straight into M05 to determine status of children & property regime."
   },
   {
     "id": "B07",
-    "from": "M04_N1",
-    "to": "M06_N1",
-    "label": "Defect in Essential Req → Voidable (FC 45)",
-    "detail": "A defect in legal capacity (18–21 no parental consent) or consent (fraud, force, insanity, impotence, STD) makes marriage voidable under FC 4(2) & 45."
+    "from": "M04_A2",
+    "to": "M06_Q1",
+    "label": "Defective Essential → Annulment Tree",
+    "detail": "A defect in legal capacity (18–21 no parental consent) or consent routes straight into M06's Voidable Marriage tree."
   },
   {
     "id": "B08",
-    "from": "M04_N5",
-    "to": "M07_N1",
-    "label": "Foreign Marriage → Foreign Divorce",
-    "detail": "Valid mixed marriages celebrated abroad (FC 26(1)) or in PH may be dissolved by foreign divorce under FC 26(2)."
+    "from": "M04_A6",
+    "to": "M07_Q1",
+    "label": "Valid Mixed Marriage → Foreign Divorce?",
+    "detail": "A validly celebrated mixed marriage (in PH or abroad under FC 26(1)) may later test M07's absolute divorce exception under FC 26(2)."
   },
   {
     "id": "B09",
-    "from": "M05_N5",
-    "to": "M11_N1",
-    "label": "Void (No Impediment / Art. 36) → FC 147",
-    "detail": "CRITICAL INTERACTION: Marriages void under FC 35(2),(3),(5),(6), Art. 36, or Art. 53 NEVER create ACP/CPG—they route directly to FC 147 co-ownership (Valdes; Diño; Chan Tee Ten 2025)."
+    "from": "M05_A1",
+    "to": "M11_A2",
+    "label": "Art. 36 Void → FC 147 (Never ACP/CPG!)",
+    "detail": "CRITICAL INTERACTION: Marriages declared void under Art. 36 NEVER create ACP/CPG—they liquidate under FC 147 equal co-ownership (Valdes; Diño; Chan Tee Ten, 2025)."
   },
   {
     "id": "B10",
-    "from": "M05_N5",
-    "to": "M11_N2",
-    "label": "Void (Bigamous / 37 / 38) → FC 148",
-    "detail": "CRITICAL INTERACTION: Void marriages with legal impediment (bigamy FC 35(4), incest FC 37, public policy FC 38, dual bad faith FC 44) route to FC 148 strict proven contribution."
+    "from": "M05_A4",
+    "to": "M11_A2",
+    "label": "Void (No Impediment / Art. 53) → FC 147",
+    "detail": "Void marriages without legal impediment (FC 35(2),(3),(5),(6), Art. 53) route directly to FC 147 equal co-ownership."
   },
   {
     "id": "B11",
-    "from": "M05_N3",
-    "to": "M10_N4",
-    "label": "Art. 40 / 41–44 → FC 50 & ACP/CPG Liq.",
-    "detail": "Unlike Art. 36, void marriages under Art. 40 (remarriage without prior nullity decree) and Art. 41–44 trigger Art. 50 & 43(2) liquidation/forfeiture rules."
+    "from": "M05_A5",
+    "to": "M11_Q3",
+    "label": "Void (Bigamous / 37 / 38 / 44) → FC 148 Proof",
+    "detail": "CRITICAL INTERACTION: Void marriages with legal impediment route into M11's FC 148 strict actual-contribution test."
   },
   {
     "id": "B12",
-    "from": "M06_N4",
-    "to": "M10_N4",
-    "label": "Annulment Dissolves Valid ACP/CPG (FC 50)",
-    "detail": "CRITICAL INTERACTION: Because a voidable marriage is VALID until annulled, a real ACP/CPG existed! Annulment dissolves & liquidates it under FC 50/102/129 with bad-faith forfeiture (FC 43(2))."
+    "from": "M05_A3",
+    "to": "M10_Q1",
+    "label": "Art. 40 & Art. 41/42 → FC 50 / 43(2) Liq.",
+    "detail": "Unlike Art. 36, void subsequent marriages under Art. 40 and terminated Art. 41/42 marriages trigger FC 50 & 43(2) ACP/CPG liquidation/forfeiture (EXCEPT Art. 44 dual bad faith → FC 148!)."
   },
   {
     "id": "B13",
-    "from": "M06_N4",
-    "to": "M05_N1",
-    "label": "Art. 53 Non-Recording Trap → Void FC 35(6)",
-    "detail": "If annulment decree, property partition, & presumptive legitime delivery are NOT recorded under FC 52–53, any subsequent marriage is VOID AB INITIO under FC 35(6)!"
+    "from": "M06_A3",
+    "to": "M10_Q1",
+    "label": "Annulment Dissolves Valid ACP/CPG (FC 50)",
+    "detail": "CRITICAL INTERACTION: Because a voidable marriage is VALID until annulled, a real ACP/CPG existed—dissolved & liquidated under FC 50/102/129 with bad-faith forfeiture!"
   },
   {
     "id": "B14",
-    "from": "M07_N2",
-    "to": "M16_N3",
-    "label": "Foreign Divorce → Rule 108 Annotation",
-    "detail": "After proving divorce decree & foreign law under FC 26(2), petitioner annotates civil status via adversarial Rule 108 proceeding (Ordaneza; Johansen 2021)."
+    "from": "M06_A4",
+    "to": "M05_A4",
+    "label": "Art. 53 Trap → Void FC 35(6) (FC 147 / 54)",
+    "detail": "Remarrying without recording annulment/partition/presumptive legitimes voids the 2nd marriage under FC 35(6) & 53 (children legitimate under FC 54; property under FC 147)."
   },
   {
     "id": "B15",
-    "from": "M07_N2",
-    "to": "M10_N5",
-    "label": "Foreign Divorce → Property Dissolution",
-    "detail": "Recognized foreign divorce severs marital ties and warrants judicial liquidation/separation of Philippine conjugal/community properties (Noveras; Van Dorn)."
+    "from": "M07_A1",
+    "to": "M16_A4",
+    "label": "Recognized Foreign Divorce → Rule 108 Annotation",
+    "detail": "Once decree & foreign law are proved under FC 26(2), petitioner annotates civil status via adversarial Rule 108 (Ordaneza; Johansen, 2021)."
   },
   {
     "id": "B16",
-    "from": "M08_N3",
-    "to": "M10_N4",
-    "label": "Legal Sep → Dissolves ACP/CPG + Forfeiture",
-    "detail": "Decree of Legal Separation dissolves ACP/CPG, forfeits guilty spouse's net profits (Quiao v. Quiao), and shifts future regime to Complete Separation (FC 63(2), 66)."
+    "from": "M07_A2",
+    "to": "M10_A5",
+    "label": "Unrecognized Foreign Divorce → JSP (FC 135(6))",
+    "detail": "In Noveras v. Noveras (2014), because the California divorce was unproved, spouses stayed married in PH and obtained Judicial Separation of Property under FC 135(6)."
   },
   {
-    "id": "M08_B17",
-    "from": "M08_N4",
-    "to": "M14_N2",
-    "label": "Spousal Duty → Support & VAWC Economic Abuse",
-    "detail": "Failure to render marital/child support (FC 68/70/195) gives rise to civil Support action (FC 194) and criminal Economic Abuse under RA 9262 (Del Socorro; Sabado)."
+    "id": "B17",
+    "from": "M08_A4",
+    "to": "M10_A5",
+    "label": "Legal Sep → Dissolves ACP/CPG + Complete Sep",
+    "detail": "Legal separation dissolves ACP/CPG, forfeits guilty spouse's net profits (Quiao), and shifts future property relations to Complete Separation (FC 63(2), 66)."
   },
   {
     "id": "B18",
-    "from": "M09_N1",
-    "to": "M10_N1",
-    "label": "No Prenup (≥1988) → Default ACP",
-    "detail": "Absent a valid written marriage settlement executed before celebration, ACP governs marriages on/after Aug 3, 1988 (FC 75); CPG governs pre-FC marriages (FC 105)."
+    "from": "M08_A2",
+    "to": "M14_Q1",
+    "label": "VAWC Economic Abuse ↔ Support Duty",
+    "detail": "Willful deprivation of marital/child support triggers both civil Support enforcement (M14) and criminal VAWC Economic Abuse (RA 9262)."
   },
   {
     "id": "B19",
-    "from": "M09_N3",
-    "to": "M11_N1",
-    "label": "FC 87 Void Donations Extends to FC 147/148",
-    "detail": "Donations between common-law partners under FC 147/148 are equally VOID under FC 87 (Matabuena; Arcaba; Ching v. Goyanko)."
+    "from": "M09_A2",
+    "to": "M10_Q1",
+    "label": "No/Void Prenup → Default ACP (FC 75)",
+    "detail": "Absent a valid written marriage settlement before celebration, ACP governs marriages ≥Aug 3, 1988 (CPG if <Aug 3, 1988)."
   },
   {
     "id": "B20",
-    "from": "M10_N4",
-    "to": "M12_N3",
-    "label": "Spouse's Death → Family Home 10-Yr Lock (FC 159)",
-    "detail": "Even when death dissolves ACP/CPG (FC 103/130), the Family Home cannot be partitioned for 10 years or while a minor beneficiary resides therein (FC 159; Arriola)."
+    "from": "M09_A5",
+    "to": "M11_Q2",
+    "label": "FC 87 Void Donations Extends to FC 147/148",
+    "detail": "Inter-spousal donation ban extends equally to unmarried cohabiting partners under FC 147/148 (Matabuena; Arcaba)."
   },
   {
     "id": "B21",
-    "from": "M05_N5",
-    "to": "M13_N1",
-    "label": "FC 54 Exception: Art. 36/53 Children = Legitimate",
-    "detail": "While void marriages normally produce illegitimate children, FC 54 preserves LEGITIMACY of children conceived/born before final judgment in Art. 36 & Art. 53 marriages."
+    "from": "M10_A4",
+    "to": "M12_A3",
+    "label": "Spouse's Death → Family Home 10-Yr Lock (FC 159)",
+    "detail": "Even when death dissolves ACP/CPG (FC 103/130), the Family Home cannot be partitioned for 10 years or while a minor beneficiary lives there (FC 159; Arriola)."
   },
   {
     "id": "B22",
-    "from": "M13_N2",
-    "to": "M16_N3",
-    "label": "Ordoña (2021): No Rule 108 to Impugn Legitimacy",
-    "detail": "Mother cannot bypass FC 167 & 170 by filing a Rule 108 petition to strike husband's name and reclassify a marital child as illegitimate."
+    "from": "M05_A1",
+    "to": "M13_Q1",
+    "label": "FC 54 & Tangarorang (2025): Art. 36 Children Legitimate",
+    "detail": "Children conceived/born before final Art. 36 judgment—AND legitimated children (Republic v. Tangarorang, Feb. 5, 2025)—retain legitimate status!"
   },
   {
     "id": "B23",
-    "from": "M13_N3",
-    "to": "M15_N1",
-    "label": "Illegitimate Child → Mother's Sole PA (FC 176)",
-    "detail": "Even after father's recognition & RA 9255 surname use, sole parental authority remains with the mother (Briones; Grande; Masbate)."
+    "from": "M13_A1",
+    "to": "M16_A5",
+    "label": "Ordoña (2021): No Rule 108 to Impugn Legitimacy",
+    "detail": "Mother cannot bypass FC 167 & 170 by filing a Rule 108 petition to erase husband's name and declare marital child illegitimate."
   },
   {
     "id": "B24",
-    "from": "M13_N1",
-    "to": "M14_N2",
-    "label": "Filiation Status → Fund for Support (FC 197)",
-    "detail": "Legitimate children's support is chargeable to ACP/CPG; illegitimate children's support is chargeable primarily to separate property of parent-obligor (FC 197)."
+    "from": "M13_A3",
+    "to": "M15_A2",
+    "label": "Non-Marital Child → Mother's Sole PA (FC 176)",
+    "detail": "Even after father's recognition & RA 9255 surname use, sole parental authority stays with the mother (Briones; Grande; Masbate)."
   },
   {
     "id": "B25",
-    "from": "M15_N1",
-    "to": "M16_N1",
-    "label": "Custody / Summary Relief (FC 238 / AM 22-09-15)",
-    "detail": "Urgent parental disputes and summary proceedings under FC 238–253 are immediately final and executory."
+    "from": "M13_A3",
+    "to": "M14_A2",
+    "label": "Filiation Status → FC 197 Separate-Property Fund",
+    "detail": "Legitimate children's support is directly charged to ACP/CPG; illegitimate children's support is charged primarily to obligor's separate property (FC 197)."
   }
 ];

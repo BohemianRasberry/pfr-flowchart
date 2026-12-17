@@ -1,5 +1,4 @@
-// 12 Exhaustive Multi-Layer Thinking Workflows (W01–W12)
-// Covering All 4 Pillars of Dean Mawis's SY 2026-2027 PFR Syllabus
+// 12 Exhaustive Multi-Layer Thinking Workflows (W01–W12 · Audited v2)
 window.PFR_WORKFLOWS = [
   {
     "id": "W01",
@@ -200,7 +199,7 @@ window.PFR_WORKFLOWS = [
           "Alexander v. Spouses Escalona (2022 En Banc)",
           "Superiora Locale v. Republic (2022)"
         ],
-        "trap": "Distinction: SC decisions abandoning old doctrines apply PROSPECTIVELY so as not to impair vested reliance interests (Pesca v. Pesca; Tala Realty)."
+        "trap": "Distinction (Pesca v. Pesca, 2001): Under NCC Art. 8 (legis interpretatio legis vim obtinet), SC interpretations of a statute form part of the law from its original enactment—only when SC abandons an old reliance-inducing doctrine does prospectivity apply!"
       },
       "s2_waiv": {
         "type": "question",
@@ -328,7 +327,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · TERRITORIALITY",
         "code": "NCC Art. 14 · Processual Presumption",
         "title": "Philippine Law Applies + Functional Immunity / Processual Presumption",
-        "prompt": "Aliens in PH are bound by PH penal/public safety laws (e.g., RA 9262 economic abuse for failing to support child; Del Socorro v. Van Wilsem, 2014). Unproved foreign law is presumed identical to PH law (Processual Presumption). International org officials (ADB) enjoy immunity ONLY for official acts—not personal torts (Westfall v. Locsin, 2024).",
+        "prompt": "Aliens in PH are bound by PH penal/public safety laws (e.g., RA 9262 economic abuse for failing to support child; Del Socorro v. Van Wilsem, 2014). Unproved foreign law is presumed identical to PH law (Processual Presumption). International org officials (ADB) enjoy ONLY functional immunity for official acts (case-by-case)—in Westfall v. Locsin (2024 En Banc), dismissal was affirmed because the screening panel's remarks were official.",
         "provisions": [
           "NCC Art. 14",
           "RPC Art. 2"
@@ -344,7 +343,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · NATIONALITY",
         "code": "NCC Arts. 15 & 16(2) · Renvoi",
         "title": "National Law Governs (Check Renvoi & FC 26(2) Exception)",
-        "prompt": "Status, capacity, and intrinsic validity/amount of successional rights follow the decedent's/Filipino's NATIONAL law (NCC 15, 16(2); Bellis; Vda. de Alcañeses, 2021). Check if foreign domiciliary conflict rule refers back to PH (Renvoi: Aznar v. Garcia). For mixed-marriage foreign divorce, apply FC 26(2) (Manalo).",
+        "prompt": "Status, capacity, and intrinsic validity/amount of successional rights follow the decedent's/Filipino's NATIONAL law (NCC 15, 16(2); Bellis). Check if foreign domiciliary conflict rule refers back to PH (Renvoi: Aznar v. Garcia). Note: Foreign tort/crash indemnity is NOT succession—apply 'state with most significant relationship' (Vda. de Alcañeses, 2021). For mixed-marriage foreign divorce, apply FC 26(2) (Manalo).",
         "provisions": [
           "NCC Art. 15",
           "NCC Art. 16(2)",
@@ -548,8 +547,8 @@ window.PFR_WORKFLOWS = [
         "cases": [
           "Mercado v. Espiritu",
           "Bambalan v. Maramba",
-          "Braganza v. Villa-Abrille",
-          "Atup v. People (2021)"
+          "Suan Chiao v. Alcantara",
+          "Braganza v. Villa-Abrille"
         ],
         "trap": "Exam Distinction: Active misrepresentation (signing 'of legal age' when physically appearing adult) = Estoppel (Mercado). Passive silence = Still Voidable (Braganza)!"
       },
@@ -564,7 +563,8 @@ window.PFR_WORKFLOWS = [
           "RA 11596"
         ],
         "cases": [
-          "Atup v. People (2021)"
+          "RA 11596",
+          "FC Art. 35(1)"
         ],
         "trap": "Contrast: 18 to below 21 without parental consent is VOIDABLE (FC 45(1)); 21 to 25 without parental advice is VALID (irregularity only, FC 15)."
       },
@@ -573,7 +573,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · STRICT PROOF / DUAL CITIZEN",
         "code": "Paña (2020) · Santos (2024) · Gana-Carait (2022)",
         "title": "Strict Proof of Insanity / No RA 9225 Renunciation for Dual Citizens by Birth",
-        "prompt": "Insanity requires clear & convincing evidence of complete deprivation of intelligence at the exact time of the act (People v. Paña, 2020 En Banc); lucid-interval contracts remain valid (NCC 1328). Dual citizens BY BIRTH (e.g., Filipino + US jus soli) need NOT execute sworn renunciation under RA 9225 to hold office (Gana-Carait v. COMELEC, 2022).",
+        "prompt": "Insanity requires clear & convincing evidence under the 3-way test (present at offense, primary cause, complete inability to appreciate nature/wrongfulness due to medically proven illness: People v. Paña, 2020 En Banc); lucid-interval contracts remain valid (NCC 1328). Dual citizens BY BIRTH need NOT execute sworn renunciation under RA 9225 (Gana-Carait, 2022). For minor guardianship abroad, UK-based Filipino aunt was appointed under A.M. 03-02-05-SC (Santos v. Republic, 2024 distinguishing Vancil).",
         "provisions": [
           "NCC 38–39, 1328",
           "ROC Rule 101",
@@ -601,16 +601,16 @@ window.PFR_WORKFLOWS = [
           "Wassmer v. Velez",
           "Tanjanco v. CA",
           "Baksh v. CA",
-          "Guevarra v. Banch (2021)"
+          "Guevarra v. Banach (2021)"
         ],
         "options": [
           {
-            "label": "YES — Walked out after full wedding prep (Wassmer) OR fraudulent seduction/deceit (Baksh / Guevarra)",
+            "label": "YES — Walked out after full wedding prep (Wassmer) OR fraudulent seduction/deceit (Baksh) — AND claimant acted in good faith",
             "tag": "Art. 21 Exception",
             "next": "o_hr_liable"
           },
           {
-            "label": "NO — Mere change of heart or consensual premarital sex between adults without fraud (Tanjanco)",
+            "label": "NO — Mere change of heart (Hermosisima), consensual year-long sex (Tanjanco), OR claimant acted in BAD FAITH/FRAUD (Guevarra v. Banach)",
             "tag": "General Rule",
             "next": "o_hr_none"
           }
@@ -621,7 +621,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · DAMAGES UNDER ART. 21",
         "code": "NCC Arts. 19–21 · Wassmer · Baksh · Guevarra",
         "title": "Liable for Actual, Moral & Exemplary Damages (Contra Bonus Mores)",
-        "prompt": "Walking out days before a fully arranged wedding (Wassmer v. Velez), using a fraudulent marriage promise as the proximate cause of seduction (Baksh v. CA), or deceptive abandonment causing humiliation (Guevarra v. Banch, 2021) triggers NCC 21 liability.",
+        "prompt": "Walking out days before a fully arranged wedding (Wassmer v. Velez) or using a fraudulent marriage promise as the proximate cause of sexual surrender (Baksh v. CA) triggers NCC 21 liability—PROVIDED the party claiming damages acted in good faith (clean hands).",
         "provisions": [
           "NCC Arts. 19, 20, 21"
         ],
@@ -629,7 +629,6 @@ window.PFR_WORKFLOWS = [
           "Wassmer v. Velez",
           "Baksh v. CA",
           "Abanag v. Mabute (2011)",
-          "Guevarra v. Banch (2021)",
           "Spouses Dorao v. Spouses David (2023)"
         ],
         "trap": "Statute of Frauds Note (Cabague v. Auxilio): While an oral promise to marry cannot be enforced specifically under NCC 1403(2)(c), actual wedding expenses/improvements made in reliance may be recovered to prevent unjust enrichment!"
@@ -637,15 +636,16 @@ window.PFR_WORKFLOWS = [
       "o_hr_none": {
         "type": "outcome",
         "badge": "CONCLUSION · NOT ACTIONABLE",
-        "code": "Hermosisima · Tanjanco",
-        "title": "No Action for Damages (Mere Breach / Mutual Carnal Knowledge)",
-        "prompt": "Where two consenting adults engage in repeated voluntary intimacy over a year without deceit or moral ascendancy, there is no actionable seduction under Art. 21 (Tanjanco v. CA; Hermosisima v. CA).",
+        "code": "Hermosisima · Tanjanco · Guevarra v. Banach (2021)",
+        "title": "No Action for Damages (Consensual / Bad-Faith Claimant Barred)",
+        "prompt": "Consensual intimacy between adults without deceit (Hermosisima; Tanjanco) yields no Art. 21 damages. Crucially, under Guevarra v. Banach (Nov. 24, 2021), a claimant who acted in BAD FAITH/FRAUD (concealing an existing marriage & true identity) CANNOT invoke NCC 19–22 or unjust enrichment to recover damages or gifts (PHP 500k) when the fiancée breaks off the engagement!",
         "provisions": [
           "NCC Art. 21"
         ],
         "cases": [
           "Hermosisima v. CA",
-          "Tanjanco v. CA"
+          "Tanjanco v. CA",
+          "Guevarra v. Banach (2021)"
         ],
         "trap": "Distinguish: Tanjanco (consensual year-long relationship) vs. Baksh (fraudulent scheme to get virgin woman to surrender herself)."
       }
@@ -768,14 +768,15 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · VOID (FC 35(2))",
         "code": "FC Arts. 3(1), 4(1), 35(2)",
         "title": "VOID AB INITIO for Absence of Solemnizing Officer's Authority",
-        "prompt": "Neither party believed in good faith that the person had authority to solemnize. Marriage is void ab initio under FC 35(2). Officer may also face criminal liability under RPC 352 / Ronulo v. People.",
+        "prompt": "Neither party believed in good faith (mistake of fact, NOT ignorance of law per Legarda Vol. 1 p. 48) that the person had authority to solemnize. Marriage is void ab initio under FC 35(2).",
         "provisions": [
           "FC Arts. 3(1), 4(1), 35(2)",
           "RPC Art. 352"
         ],
         "cases": [
           "Villar v. Paraiso",
-          "Ronulo v. People (2014)"
+          "Navarro v. Domagtoy",
+          "Aranes v. Occiano"
         ],
         "trap": "Nuance: A judge solemnizing outside territorial jurisdiction is administratively sanctioned (Navarro; Beso), but the marriage itself is generally upheld unless total lack of authority + bad faith (Aranes v. Occiano)."
       },
@@ -817,7 +818,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · VOID (FC 35(3))",
         "code": "FC Art. 35(3) · Niñal · Dayot · Abbas",
         "title": "VOID AB INITIO for Absence of Valid Marriage License",
-        "prompt": "Falsifying an Art. 34 affidavit (when cohabitation was <5 years or an impediment existed during the 5-year span) is total absence of license, NOT an irregularity (Niñal v. Bayadog; Republic v. Dayot). LCR certification of 'no record despite diligent search' suffices to prove absence (Abbas; Kho; Cariaga, 2021).",
+        "prompt": "Falsifying an Art. 34 affidavit (when cohabitation was <5 years or an impediment existed during the 5-year span) is total absence of license, NOT an irregularity (Niñal v. Bayadog; Republic v. Dayot). LCR certification of 'no record despite diligent search' suffices to prove absence (Abbas; Kho; Cariaga, 2021). Also note: an authorized priest who performs a 'blessing' ceremony knowing the couple has no license is criminally liable under RPC Art. 352 (Ronulo v. People, 2014)!",
         "provisions": [
           "FC Arts. 3(2), 4(1), 34, 35(3)"
         ],
@@ -826,7 +827,8 @@ window.PFR_WORKFLOWS = [
           "Republic v. Dayot (2008)",
           "Abbas v. Abbas (2013)",
           "Kho v. Republic (2016)",
-          "Cariaga v. Republic (2021)"
+          "Cariaga v. Republic (2021)",
+          "Ronulo v. People (2014)"
         ],
         "trap": "Critical Contrast: Getting a real license from the WRONG municipality (Alcantara) = Irregularity (VALID). Fabricating an Art. 34 affidavit (Dayot) = Total Absence (VOID)!"
       },
@@ -1199,7 +1201,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · AUTOMATIC TERMINATION",
         "code": "FC Arts. 42–44",
         "title": "2nd Marriage Valid Until Terminated by Recording Affidavit of Reappearance",
-        "prompt": "Under FC 42, recording a sworn Affidavit of Reappearance in the LCR of the subsequent spouses' residence AUTOMATICALLY terminates the 2nd marriage (no court case needed unless contested). Children of 2nd marriage remain LEGITIMATE (FC 43(1)); property dissolved with bad-faith forfeiture (FC 43(2)). EXCEPTION: If BOTH 2nd-marriage spouses acted in BAD FAITH, 2nd marriage is VOID AB INITIO (FC 44)!",
+        "prompt": "Under FC 42, recording a sworn Affidavit of Reappearance in the LCR of the subsequent spouses' residence AUTOMATICALLY terminates the 2nd marriage (UNLESS there is a judgment annulling/declaring void the PREVIOUS 1st marriage). Children of 2nd marriage remain LEGITIMATE (FC 43(1)); property dissolved with bad-faith forfeiture (FC 43(2)). EXCEPTION: If BOTH 2nd-marriage spouses acted in BAD FAITH, 2nd marriage is VOID AB INITIO (FC 44), donations/wills revoked by operation of law, and property falls under FC 148!",
         "provisions": [
           "FC Arts. 41, 42, 43, 44"
         ],
@@ -1649,7 +1651,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · CLEAN ANNULMENT",
         "code": "FC Arts. 50–54 · NCC 371",
         "title": "Annulled & Liquidated — Parties Free to Remarry",
-        "prompt": "ACP/CPG liquidated under FC 102/129; bad-faith spouse forfeits share in net profits (FC 43(2)); children conceived/born before decree stay LEGITIMATE (FC 54); innocent wife may resume maiden name (NCC 371; Remo v. DFA). Subsequent marriage is VALID.",
+        "prompt": "ACP/CPG liquidated under FC 102/129; bad-faith spouse forfeits share in net profits (FC 43(2)); children conceived/born before decree stay LEGITIMATE (FC 54); guilty wife SHALL resume maiden name, while innocent wife MAY resume maiden name or keep husband's UNLESS court orders otherwise or either remarries (NCC 371; Remo v. DFA). Subsequent marriage is VALID.",
         "provisions": [
           "FC Arts. 50–54, 43(2), 102, 129",
           "NCC Art. 371"
@@ -1673,7 +1675,7 @@ window.PFR_WORKFLOWS = [
           "Valdes v. QC-RTC",
           "Diño v. Diño (2011)"
         ],
-        "trap": "Bar Goldmine: Art. 53 void marriages are one of the ONLY TWO void marriages whose children remain LEGITIMATE under FC 54 (the other being Art. 36)!"
+        "trap": "Bar Goldmine: (1) Art. 53 applies ONLY to prior marriages annulled under Art. 45 or declared void under Art. 40 (NOT Art. 36: Diño; Legarda Vol. 1 p. 112)! (2) Art. 53 void marriages are one of the ONLY TWO void marriages whose children remain LEGITIMATE under FC 54 (the other being Art. 36)!"
       }
     }
   },
@@ -1804,7 +1806,7 @@ window.PFR_WORKFLOWS = [
           "Quiao v. Quiao (2012)",
           "Laperal v. Republic",
           "Ocampo v. Ocampo (2015)",
-          "Go v. Go (2026)"
+          "Go v. Chan-Go (Nov. 18, 2025)"
         ],
         "trap": "Triple Trap: (1) Wife CANNOT revert to maiden name after Legal Separation (Laperal)! (2) Reconciliation sets aside decree, EXCEPT property separation stays unless revived (FC 66–67)! (3) Cooling-off period (6 mos) does NOT bar acting on support pendente lite & custody (Araneta v. Concepcion)!"
       },
@@ -1996,7 +1998,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · FAMILY BENEFIT TEST",
         "code": "FC Arts. 94, 121–122 · Luzon Surety · Buado",
         "title": "Binds ACP/CPG ONLY If Proved to Redound to Family Benefit",
-        "prompt": "Obligations incurred by one spouse without the other's consent bind ACP/CPG ONLY to the extent they REDOUNDED TO THE BENEFIT OF THE FAMILY (FC 94(3)/121(3)). Accommodation suretyship for a 3rd party (Luzon Surety; Ayala Investment; Security Bank) or civil liability from a personal crime/slander (Buado v. CA) does NOT automatically benefit the family! Exception: Direct business/profession profits benefiting the household (G-Tractors; Gelano).",
+        "prompt": "Obligations incurred by one spouse without the other's consent bind ACP/CPG ONLY to the extent they REDOUNDED TO THE BENEFIT OF THE FAMILY (FC 94(3)/121(3)). Accommodation suretyship for a 3rd party (Luzon Surety; Ayala Investment; Security Bank) does NOT automatically benefit the family. For criminal indemnities/fines: in ACP (FC 94(9)), advanced immediately if debtor has no exclusive property; in CPG (FC 122(3)), enforceable against CPG ONLY AFTER Art. 121 family obligations are covered & exclusive property is insufficient (Pana v. Heirs of Juanite, 2012 corrected Buado v. CA and reinforced People v. Lagrimas!).",
         "provisions": [
           "FC Arts. 94, 121, 122"
         ],
@@ -2005,7 +2007,8 @@ window.PFR_WORKFLOWS = [
           "Gelano v. CA",
           "G-Tractors v. CA",
           "Ayala Investment v. CA",
-          "Buado v. CA (2009)"
+          "Buado v. CA (2009)",
+          "Pana v. Heirs of Juanite (2012)"
         ],
         "trap": "Subsidiary Liability Nuance: Personal fines/indemnities (FC 94(9)/122(3)) are charged to EXCLUSIVE property first; ACP/CPG advances them ONLY if exclusive property is insufficient AND (in CPG) all Art. 121 family charges have been covered!"
       },
@@ -2078,7 +2081,7 @@ window.PFR_WORKFLOWS = [
         ],
         "options": [
           {
-            "label": "Void under Art. 40 (remarried w/o prior nullity decree) OR Art. 41–44 presumptive death",
+            "label": "Void under Art. 40 (remarried w/o prior nullity decree) OR terminated Art. 41/42 marriage (NOTE: Art. 44 dual bad faith → FC 148!)",
             "tag": "Art. 50 / 43(2) Path",
             "next": "o_art50"
           },
@@ -2088,7 +2091,7 @@ window.PFR_WORKFLOWS = [
             "next": "s2_147"
           },
           {
-            "label": "Incapacitated to marry: Bigamous/Adulterous (35(4)), Minor (<18, 35(1)), Incest (37), Public Policy (38), or Art. 44",
+            "label": "Incapacitated to marry: Bigamous/Adulterous (35(4)), Minor (<18, 35(1)), Incest (37), Public Policy (38), Art. 44, or Same-Sex (Josef v. Ursua, 2025)",
             "tag": "Legal Impediment Exists",
             "next": "s2_148"
           }
@@ -2148,7 +2151,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · FC 147 (50/50 CO-OWNERSHIP)",
         "code": "FC Art. 147 · Valdes · Perez (2021) · Chan Tee Ten (2025)",
         "title": "Equal Co-Ownership (Domestic Care Counts as Equal Contribution!)",
-        "prompt": "Under FC 147: (1) Wages/salaries owned in EQUAL shares; (2) Properties acquired during cohabitation through work/industry are PRESUMED acquired by joint efforts and owned EQUALLY (50/50)—homemaking & childcare count as equal contribution! (3) Neither party may encumber/dispose inter vivos without the other's consent during cohabitation (Perez Jr., 2021); (4) Applies to Art. 36 nullity without waiting for Art. 50–51 (Diño; Paterno; Chan Tee Ten, Aug 2025).",
+        "prompt": "Under FC 147: (1) Wages/salaries owned in EQUAL shares; (2) Properties acquired during cohabitation through work/industry are PRESUMED acquired by joint efforts and owned EQUALLY (50/50)—homemaking & childcare count as equal contribution; (3) Fruits of separate/exclusive properties are EXCLUDED (Buenaventura v. CA); (4) Neither party may encumber/dispose inter vivos without consent during cohabitation (Perez Jr., 2021); (5) Applies to Art. 36 nullity without waiting for Art. 50–51 (Diño; Paterno; Chan Tee Ten, Aug 2025).",
         "provisions": [
           "FC Art. 147",
           "NCC Arts. 484–501"
@@ -2160,7 +2163,7 @@ window.PFR_WORKFLOWS = [
           "Perez Jr. v. Perez-Senerpida (2021)",
           "Chan Tee Ten v. Tee Ten (2025)"
         ],
-        "trap": "Subtle Rule: If BOTH parties to a void marriage were in bad faith, their bad faith cancels out—NO forfeiture occurs (both treated as in good faith)!"
+        "trap": "Critical Contrast (FC 147 vs. FC 148): Under FC 147 par. 4, forfeiture triggers 'when only one of the parties to a void marriage is in good faith'; under FC 148 par. 3, forfeiture applies EVEN IF BOTH PARTIES ARE IN BAD FAITH (no in pari delicto defense: Legarda Vol. 2 p. 189)!"
       },
       "o_147_forfeit": {
         "type": "outcome",
@@ -2219,9 +2222,10 @@ window.PFR_WORKFLOWS = [
           "Cariño v. Cariño (2001)",
           "Lacbayan v. Samoy (2011)",
           "Tambuyat v. Tambuyat (2015)",
-          "Benasa v. Mahor (2022)"
+          "Benasa v. Mahor (2022)",
+          "Josef v. Ursua (Feb. 5, 2025)"
         ],
-        "trap": "Bigamy Property Trap: In a bigamous 2nd marriage, the married husband's proven share under FC 148 goes straight to his FIRST (valid) marriage's ACP/CPG—if unmarried & in bad faith, forfeited to common children!"
+        "trap": "Two Traps: (1) Bigamy share of married spouse accrues to FIRST valid marriage's ACP/CPG; if BOTH parties are in bad faith, forfeiture applies to BOTH (FC 148 par. 3)! (2) Same-sex cohabitation falls under FC 148, NOT FC 147 (Josef v. Ursua, Feb. 5, 2025)!"
       },
       "o_148_zero": {
         "type": "outcome",
@@ -2490,14 +2494,15 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · LEGITIMATION TEST",
         "code": "FC Arts. 177–182 · RA 9858 · Boquiren (2023)",
         "title": "Valid ONLY If Parents Had No Impediment (or ONLY Minority <18) at Conception",
-        "prompt": "Under FC 177 as amended by RA 9858, legitimation takes place by subsequent valid marriage ONLY if parents had NO legal impediment at the time of conception—OR were disqualified ONLY because either/both were BELOW 18! If either parent was still married to someone else at conception, legitimation is IMPOSSIBLE (Abadilla v. Tabiliran; Republic v. Boquiren, 2023)—use RA 11642 adoption instead.",
+        "prompt": "Under FC 177 as amended by RA 9858, legitimation takes place by subsequent valid marriage ONLY if parents had NO legal impediment at the time of conception—OR were disqualified ONLY because either/both were BELOW 18! If either parent was still married to someone else at conception, legitimation is IMPOSSIBLE (Abadilla v. Tabiliran; Republic v. Boquiren, 2023)—use RA 11642 adoption instead. Plus (Republic v. Tangarorang, Feb. 5, 2025): Once validly legitimated, the child RETAINS legitimate status even if the parents' subsequent marriage is later declared void under Art. 36!",
         "provisions": [
           "FC Arts. 177–182",
           "RA 9858"
         ],
         "cases": [
           "Abadilla v. Tabiliran",
-          "Republic v. Boquiren (2023)"
+          "Republic v. Boquiren (2023)",
+          "Republic v. Tangarorang (Feb. 5, 2025)"
         ],
         "trap": "Exam Trap: Check impediment at the TIME OF CONCEPTION (not birth)! Subsequent annulment of an existing marriage before birth still does NOT allow legitimation."
       },
@@ -2506,7 +2511,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · RA 11642 ADMIN ADOPTION",
         "code": "RA 11642 Secs. 21–23, 41–43 · Bagcat-Gullas (2023)",
         "title": "Administrative Process via NACC — Strict Joint Adoption, Written Consent & Adoptee-Only Rescission",
-        "prompt": "RA 11642 shifted domestic adoption from courts to the NACC (administrative). Key rules: (1) Adopter ≥25 yrs & ≥16 yrs older (unless biological parent/spouse); (2) Spouses MUST adopt jointly (exceptions in Sec. 21; In Re Michelle Lim); (3) Written consent of biological parents & children ≥10 yrs is jurisdictional/indispensable (Landingin; Bagcat-Gullas, 2023); (4) ONLY the ADOPTEE may rescind adoption—NEVER the adopters (Lahom v. Sibulo); (5) Upon death of adoptive parent, parental authority reverts to biological parent (Bartolome v. SSS).",
+        "prompt": "RA 11642 (2022, repealing RA 8552) shifted domestic adoption from Family Courts to NACC (administrative). Key updates: (1) Filipino adopter ≥25 yrs & ≥16 yrs older (alien: ≥5 yrs habitual/permanent PH residence); (2) Spouses MUST adopt jointly (Sec. 21 exceptions; In Re Michelle Lim); (3) Written consent of bio parents & children ≥10 yrs is indispensable (Landingin; Bagcat-Gullas, 2023); (4) Sec. 41 extends legitimate filiation to adopter's parents, legitimate siblings & legitimate descendants; (5) ONLY ADOPTEE may rescind (Lahom v. Sibulo); upon adopter's death during minority, PA reverts to bio parent (Bartolome v. SSS).",
         "provisions": [
           "RA 11642 Secs. 21, 22, 23, 41, 42, 43"
         ],
@@ -2579,7 +2584,7 @@ window.PFR_WORKFLOWS = [
         "badge": "CONCLUSION · SUPPORT RULES",
         "code": "FC Arts. 194–208 · AM 21-03-02-SC",
         "title": "Follow Strict FC 199 Order, Demandability (FC 203) & Non-Waivability",
-        "prompt": "(1) Order (FC 199): Spouse → Descendants → Ascendants (grandparents strictly SUBSIDIARY upon proof parents cannot pay: Mangonon; Spouses Lim) → Siblings. In-laws are NOT obliged (Pelayo v. Lauron). (2) Source (FC 197): ACP/CPG for spouses & legitimate children; separate property for illegitimate children. (3) Demandability (FC 203): Payable ONLY from judicial/extrajudicial demand (never retroactively before demand!). (4) Defenses: Wife's adultery bars spousal support pendente lite (Lerma)—NEVER bars children's support. Future support cannot be waived (NCC 2035; De Asis).",
+        "prompt": "(1) Order of Givers (FC 199): Spouse → Descendants → Ascendants (grandparents strictly SUBSIDIARY upon proof parents cannot pay: Mangonon; Spouses Lim) → Siblings. Order of Recipients (FC 200): Child under PA is PREFERRED over spouse! In-laws are NOT obliged (Pelayo v. Lauron). (2) Source: ACP/CPG for spouses & common/legitimate children (FC 94(1)/121(1)); SEPARATE PROPERTY FIRST (FC 197) for illegitimate children, legitimate ascendants, grandchildren, & siblings! (3) Demandability (FC 203): Payable ONLY from judicial/extrajudicial demand. (4) Wife's proved adultery bars spousal support pendente lite (Lerma; Reyes v. Ines-Luciano)—NEVER bars children's support.",
         "provisions": [
           "FC Arts. 194–208",
           "NCC Art. 2035",
@@ -2643,7 +2648,7 @@ window.PFR_WORKFLOWS = [
           "Gualberto v. Gualberto (2005)",
           "Tonog v. CA"
         ],
-        "trap": "Key Distinction: Sexual orientation or isolated indiscretion away from the child ≠ compelling reason (Gualberto)!"
+        "trap": "Two Traps: (1) Mother's lesbianism alone ≠ compelling reason (Gualberto)! (2) The over-7 child's choice rule (FC 213 par. 1) applies ONLY between MARRIED parents—NOT to illegitimate children (Masbate v. Relucio, 2018)!"
       },
       "o_illeg_pa": {
         "type": "outcome",
@@ -2675,7 +2680,7 @@ window.PFR_WORKFLOWS = [
         "cases": [
           "Apolinario v. Heirs of Delos Santos (2024)"
         ],
-        "trap": "Important Limit (FC 233): Persons exercising substitute/special PA can NEVER inflict corporal punishment on the child!"
+        "trap": "Corporal Punishment Distinction (FC 233 & RA 10165 Sec. 7): Prohibited for SPECIAL PA (schools/teachers/child-care entities) and FOSTER PARENTS—whereas SUBSTITUTE PA (grandparents/siblings/custodians) has the same authority over the child's person as parents (FC 233 par. 1)!"
       },
       "o_funeral": {
         "type": "outcome",
@@ -2750,7 +2755,7 @@ window.PFR_WORKFLOWS = [
           "Bartolome v. Republic (2019)",
           "Republic v. Felix (2020)"
         ],
-        "trap": "Exam Trap: Changing the YEAR of birth is NEVER administrative—it ALWAYS requires adversarial Rule 108!"
+        "trap": "Two Traps: (1) Changing YEAR of birth is NEVER administrative—always adversarial Rule 108! (2) Post-RA 10172 (Aug 15, 2012), patently clerical sex/day/month errors must exhaust LCR administrative remedy first (Republic v. Sali, 2017; Gallo only used Rule 108 because filed pre-RA 10172)!"
       },
       "o_reg_103": {
         "type": "outcome",
